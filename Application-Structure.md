@@ -1,6 +1,8 @@
 #Application Structure
 
 ##Core Directories
+
+
 *JCORE/[APIS](https://github.com/CHGLongStone/just-core/wiki/APIs)
 *JCORE/[CONFIG](https://github.com/CHGLongStone/just-core/wiki/CONFIG)
 *JCORE/[CORE](https://github.com/CHGLongStone/just-core/wiki/CORE)
