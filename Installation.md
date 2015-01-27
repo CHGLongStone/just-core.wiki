@@ -1,10 +1,9 @@
 ##1) Get a copy of JCORE
-Check out a copy of JCORE from here: (Subversion only at this point)
-svn checkout svn://svn.code.sf.net/p/just-core/svn/trunk just-core-svn
+Check out a copy of JCORE from here: https://github.com/CHGLongStone/just-core.wiki.git
 You can do this on a desktop for initial set up.
 
 ##2) Set up your source control layer
-Just because JCORE uses Subversion by default doesn't mean that you have to yourself. You will need to move copies of some of the some of the directories in your own source control system.
+Just because JCORE uses GitHub by default doesn't mean that you have to yourself. You will need to move copies of some of the some of the directories in your own source control system.
 
 ####APIS
 You can check out a local copy of this to see an example.
