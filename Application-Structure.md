@@ -3,12 +3,12 @@
 ##Core Directories
 
 
-*JCORE/[APIS](https://github.com/CHGLongStone/just-core/wiki/APIs)
-*JCORE/[CONFIG](https://github.com/CHGLongStone/just-core/wiki/CONFIG)
-*JCORE/[CORE](https://github.com/CHGLongStone/just-core/wiki/CORE)
-*JCORE/[PACKAGES](https://github.com/CHGLongStone/just-core/wiki/PACKAGES)
-*JCORE/[PLUGINS](https://github.com/CHGLongStone/just-core/wiki/PLUGINS)
-*JCORE/[TEMPLATES](https://github.com/CHGLongStone/just-core/wiki/TEMPLATES)
+* [JCORE/APIS](https://github.com/CHGLongStone/just-core/wiki/APIs)
+* [JCORE/CONFIG](https://github.com/CHGLongStone/just-core/wiki/CONFIG)
+* [JCORE/CORE](https://github.com/CHGLongStone/just-core/wiki/CORE)
+* [JCORE/PACKAGES](https://github.com/CHGLongStone/just-core/wiki/PACKAGES)
+* [JCORE/PLUGINS](https://github.com/CHGLongStone/just-core/wiki/PLUGINS)
+* [JCORE/TEMPLATES](https://github.com/CHGLongStone/just-core/wiki/TEMPLATES)
 
  
  
