@@ -1,4 +1,4 @@
-#Application Structure
+#Framework Structure
 
 ##Core Directories
 
