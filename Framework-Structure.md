@@ -26,8 +26,9 @@ see [just-core apis](https://github.com/CHGLongStone/just-core-stub/wiki#jcoreap
 see: [APPLICATION CONFIGURATION](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
 
 ####JCORE/[CORE:foundation]
+[vendor/just-core/foundation/CORE the service bus at the foundation](https://github.com/CHGLongStone/just-core/wiki/just-core-service-bus)
 
-vendor/just-core/foundation/CORE the service bus at the foundation. 
+ 
 
  * Authentication/Authorization 
  * Cache (opcode and data) 
