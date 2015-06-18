@@ -30,13 +30,15 @@ see: [APPLICATION CONFIGURATION](https://github.com/CHGLongStone/just-core-stub/
 vendor/just-core/foundation/CORE the foundation. 
 [just-core](https://github.com/CHGLongStone/just-core/wiki)
 
- - Authentication/Authorization 
- - Cache (opcode and data) 
- - Data layer (DAO and connection management) 
- - Exception, Localization 
- - Load (bootstrap and autoload )
- - Templater 
- - Transport layer 
+ * Authentication/Authorization 
+ * Cache (opcode and data) 
+ * Data layer (connection management) 
+ * DAO (basic Data Access Objects) 
+ * Exception
+ * Localization 
+ * Load (bootstrap and autoload )
+ * Templater 
+ * Transport layer 
 
 Given that JCORE is explicitly SOA (Service Oriented Architecture), plugins are meant to be discrete service objects/sets. 
 
