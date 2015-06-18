@@ -1,20 +1,5 @@
 #Framework Structure
 
-##Core Directories
-
-
-* [JCORE/CORE](https://github.com/CHGLongStone/just-core/wiki/CORE)
-* [JCORE/TEMPLATES](https://github.com/CHGLongStone/just-core/wiki/TEMPLATES)
-
- 
- 
- 
- <br> <br> <br>
-
-###The Layout
-the expected install is something along the lines of
-/var/www/http/* - your "servable" directory root
-/var/www/JCORE - your install directory
 
 ####JCORE/[APIS]
 contains example API's (SOA, ReST, basic HTTP) as well as the "default_admin_api" 
