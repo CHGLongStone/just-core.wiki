@@ -38,9 +38,10 @@ Simple:
 		
 		- DAO and access to multiple types of DB  by short name "DSN" [Data Source Name]
 			- inc. NOSQL [to come]
-			- built in master/slave relationship (for RDBMS supporting it) in DSN name space
+			- built in master/slave relationship (for RDBMS supporting it) 
+                          in DSN name space
 				- instantiate from the slave (or master)
-					- save to the master on decomposition or request (MySQL && Postgres)
+				- save to the master on decomposition or request (MySQL && Postgres)
 		
 		- DB access through DSN and central database interface
 			- add as many DB's as you need, 
