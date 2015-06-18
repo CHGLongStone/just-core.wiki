@@ -30,25 +30,32 @@ Simple:
 			- separate transport layer can handle 
 			       - JSONRPC (AJAX), HTTP, SOAP, etc...
 				- all processing should be separate from the transport layer, 
-				  reuse the same business logic for different API's
+				- reuse the same business logic for different API's
 			
 		- built in logging 
                         - for performance, BI and log to multiple facilities: 
                           SYSLOG (PHP default), UDP, DB etc.
-		
-		- DAO and access to multiple types of DB  by short name "DSN" [Data Source Name]
-			- inc. NOSQL [to come]
-			- built in master/slave relationship (for RDBMS supporting it) 
-                          in DSN name space
+
+		- DB access through "DSN" [Data Source Name] and central interface
+			- integrated connection manager
+			      - add as many DB's as you need 
+			      - connections are instantiated only on request to the DB
+			- literally CRUD API methods
+                              - Create, Retrieve, Update, Delete, Raw 
+			- access your database(s) in POS [Plain Old SQL for MySQL/Postgres]
+                              - NOSQL & memory stores to come
+			- get an array, object or raw PHP resource as the result 
+
+		- DAO (Data Access Objects)
+                        - simplified persistence for most common entity structures
+                               - no ORM bloat
+                        - easy to prototype, easy to extend and optimize
+	         		- new object creation from table introspection
+		        	- internal changes tracked and stored on decomposition 
+			- built in master/slave relationship in DSN name space 
 				- instantiate from the slave (or master)
 				- save to the master on decomposition or request (MySQL && Postgres)
 		
-		- DB access through DSN and central database interface
-			- add as many DB's as you need, 
-			   connections are instantiated only on request to the DB
-			- access your database(s) in POS [Plain Old SQL for MySQL/Postgres]
-			- get an array or raw PHP resource back 
-	
 		- built in cache management
 			- leverage common opcode caches
 			     - APC, xcache, Eaccelerator
@@ -65,7 +72,8 @@ Simple:
 			- easy syntax for programmers to understand, manage and maintain
 			- can be changed @ runtime 
 			- should be OPCODE cached for higher performance
-		
+
+	Resource Management:
 		- deploy a common code base over multiple applications
 			- shorten the learning curve when reassigning your resources 
 		
