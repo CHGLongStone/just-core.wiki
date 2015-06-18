@@ -20,12 +20,16 @@ Simple:
 	Development:
 		- developers can worry about what they need to get done, not basic functionality/basic due dilligence (error checking every query etc.)
 		
-		- built in, dirt simple templating system. can output any text based file  
-                        -(has been used in production environments for [HTML, CSS, PHP, XML])
+		- built in, dirt simple templating system. 
+                        - can output any text based file  
+                        - used in production environments for 
+                               - HTML, CSS, PHP, XML
 		
 		- SOA and "plugin" architecture 
-			- separate transport layer can handle JSONRPC (AJAX), HTTP, SOAP, etc...
-				- all processing should be separate from the transport layer, reuse the same business logic for different API's
+			- separate transport layer can handle 
+			       - JSONRPC (AJAX), HTTP, SOAP, etc...
+				- all processing should be separate from the transport layer, 
+				  reuse the same business logic for different API's
 			- plugins are self contained with a boot strap process to load any other plugin dependencies
 			
 		- built in logging (for performance, BI and... no one ships errors to production right :-/)
@@ -33,24 +37,32 @@ Simple:
 			- log to multiple facilities: SYSLOG (PHP default), UDP, DB, email (tread carefully)
 		
 		- DAO and access to multiple types of DB  by short name "DSN" [Data Source Name]
-			- inc. NOSQL like couch/redis [to come]
+			- inc. NOSQL like redis [to come]
 			- built in master/slave relationship (for RDBMS supporting it) in DSN name space
 				- instantiate from the slave (or master)
 					- save to the master on decomposition or request (MySQL && Postgres)
 		
-		- DB access through DSN and central database interface
-			- add as many DB's as you need, connections are instantiated only on request to the DB
+		- DB access through DSN (Data Source Name) and central database interface
+			- add as many DB's as you need, 
+			   connections are instantiated only on request to the DB
 			- access your database(s) in POS [Plain Old SQL for MySQL/Postgres]
 			- get an array or raw PHP resource back 
 	
-		- built in cache (multiple API's (APC, xcache, Eaccelerator) , write through, write back, write your own)
+		- built in cache management
+			- leverage common opcode caches
+			     - APC, xcache, Eaccelerator
+			- use opcode, memory or nosql for data caching 
+			- common api format with built in hooks at the data layer
+			     - write through, write back, write your own
 		
 	Deployment:
-		- *.ini based configurations 
-			- easy syntax for syadmins to understand, managae and maintain
-			- can be changed @ runtime (should be OPCODE cached for high performance)
+		- *.php based configurations 
+			- easy syntax for programmers to understand, manage and maintain
+			- can be changed @ runtime 
+			- should be OPCODE cached for higher performance
 		
-		- deploy CORE, plugins and API's separately from source control
+		- just-core and "stub projects" use composer to manage auto include 
+		    paths for package management including this core package
 		
 		- deploy a common code base over multiple applications
 			- shorten the learning curve when reassigning your resources 
