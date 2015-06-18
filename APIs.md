@@ -1,6 +1,7 @@
 #APIS
 
 An API in JCORE is an HTTP or CLI exposed directory that will load a specific set of plugins.
+Given that JCORE is explicitly SOA service objects/sets are the primary area of focus in application development. 
 
 ###Basic API directory Structure
 
