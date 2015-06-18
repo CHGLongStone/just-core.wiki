@@ -27,8 +27,7 @@ see: [APPLICATION CONFIGURATION](https://github.com/CHGLongStone/just-core-stub/
 
 ####JCORE/[CORE:foundation]
 
-vendor/just-core/foundation/CORE the foundation. 
-[just-core](https://github.com/CHGLongStone/just-core/wiki)
+vendor/just-core/foundation/CORE the service bus at the foundation. 
 
  * Authentication/Authorization 
  * Cache (opcode and data) 
