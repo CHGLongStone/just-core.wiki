@@ -3,7 +3,7 @@ just-core
 
 Just "CORE" 
 
-This is a framework "foundation" that designed from hard lessons learned in both high load (100K++ concurrent) and highly volitile distributed environments. 
+This is a framework "foundation" that designed from hard lessons learned in both high load (100K++ concurrent) and highly volatile distributed environments. 
 
 As of June 2012 this project will proceed under the TOGAF ADM* and an Architectural Review Board will be established by Sept. 2012. Artifacts produced from the ADM will be included as part of the documentation of this project.
 
