@@ -31,4 +31,7 @@ The Packages from just-core follow a specific structure according to the functio
         README.md
 ```    
 
-The namespace call will be something like `$LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;`
+The namespace call will be something like 
+```
+$LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;
+```
