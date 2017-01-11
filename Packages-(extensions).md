@@ -24,7 +24,7 @@ You can easily include other packages that are available through the [composer l
 ```   
 
 The Packages from just-core follow a specific structure according to the functionality they provide.
- * the `SERVICES` will almost always be provide unless the package is specifically providing functionality for the transport/presentation layer only
+ * the `SERVICES` directory will almost always exist unless the package is specifically providing functionality for the transport/presentation layer only
  * the `API` directory will be supplied when the package requires an example API 
   - in this case the API path MUST be available in a context that allows the execution of PHP (HTTP, CLI)
    * it is expected this will be treated as a stub and copied into the main application repository to be modified
