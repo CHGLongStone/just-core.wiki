@@ -30,5 +30,5 @@ The Packages from just-core follow a specific structure according to the functio
         [name].example.php
         README.md
 ```    
-    The full path being something like:
-    /var/www/JCORE/PLUGINS/OpenIDClient/CLASS/OpenIDClient.class.php
+
+The namespace call will be something like `$LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;`
