@@ -28,7 +28,7 @@ The Packages from just-core follow a specific structure according to the functio
  * the `API` directory will be supplied when the package requires an example API 
   - in this case the API path MUST be available in a context that allows the execution of PHP (HTTP, CLI)
    * it is expected this will be treated as a stub and copied into the main application repository to be modified
- * if there is a file with the mask CONFIG.AUTOLOAD.[name].[global/local].php 
+ * if there is a file with the mask CONFIG.AUTOLOAD.[name].[global/local/*].php 
   - it is expected this will be treated as a stub and copied into the main application repository under CONFIG/AUTOLOAD 
     * see [application-configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
 * if there is a file with the mask [name].example.php it will give an example of the package usage
