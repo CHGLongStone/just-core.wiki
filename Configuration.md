@@ -8,6 +8,7 @@ The just-core configuration manager uses a Zend style file pattern matching `*{g
 with `[application_release#]/CONFIG/AUTOLOAD` 
 
 changed to a symbolic link back to 
+
 `[application_prod]/cfg`.
 
 In either case the just-core configuration manager will load all files with the `global` namespace first with any files having a `local` namespace overwriting `global values`.
