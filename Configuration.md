@@ -6,6 +6,7 @@
 
 The just-core configuration manager uses a Zend style file pattern matching `*{global,local}.php` to load files from the  `[application_root]/CONFIG/AUTOLOAD` directory in the development environment or the `[application_prod]/cfg` directory 
 with `[application_release#]/CONFIG/AUTOLOAD` 
+
 changed to a symbolic link back to 
 `[application_prod]/cfg`.
 
