@@ -3,6 +3,8 @@
 
 Packages in the just-core ecosystem are meant to be simple/small extensions to the core platform. Package management is handled by [Composer](https://getcomposer.org/) and all public just-core packages are [registered](https://packagist.org/packages/just-core/) with [Packagist](https://packagist.org).
 
+You can easily include other packages that are available through the [composer load mechanism](https://getcomposer.org/doc/05-repositories.md) including your private repositories, `these will require authentication`.
+
 
 
 
