@@ -11,7 +11,10 @@ changed to a symbolic link back to
 
 `[application_prod]/cfg`.
 
-In either case the just-core configuration manager will load all files with the `global` namespace first with any files having a `local` namespace overwriting `global values`.
+In either case the just-core configuration manager will load all files with the `global` namespace first with any files having a `local` namespace overwriting `global values`. 
+
+#### FILES EXCLUDING "global" or "local" in the namespace WILL NOT be loaded
+
 
 In the production environment the configuration directory and files will be compiled to a single file to reduce file I/O. The configuration directory in the production environment is also hashed so the contents will be re-compiled when modified. 
 
