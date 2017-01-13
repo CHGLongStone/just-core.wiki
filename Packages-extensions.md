@@ -45,4 +45,12 @@ composer info
 ```
 composer repository dist (downloader) types 
 Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, file, path.
+        runs every update
+	"scripts": {
+		"post-package-install": [
+			"./check_scripts_install.sh;"
+		]
+	},
+
+
 ```
