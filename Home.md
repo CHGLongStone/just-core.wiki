@@ -1,7 +1,7 @@
 just-core
 ================================================================================
 
-Just "CORE" 
+#just-core 
 
 This is a framework "foundation" that designed from hard lessons learned in both high load (100K++ concurrent) and highly volatile distributed environments. 
 
