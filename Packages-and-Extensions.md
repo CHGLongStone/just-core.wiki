@@ -1,4 +1,4 @@
-#Packages
+#Packages and Extensions
 
 
 Packages in the just-core ecosystem are meant to be simple/small extensions to the core platform. Package management is handled by [Composer](https://getcomposer.org/) and all public just-core packages are [registered](https://packagist.org/packages/just-core/) with [Packagist](https://packagist.org).
@@ -41,9 +41,40 @@ The namespace call will be something like
 $LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;
 ```
 
-composer info
+#### Things to know about Composer
 ```
-composer repository dist (downloader) types 
+Using external repositories (including private ones) 
+https://getcomposer.org/doc/05-repositories.md#package-2
+
+	"repositories": [
+		{
+			"type": "package",
+			"package": {
+				"name": "just-core/scripts",
+				"version": "master",
+				"dist": {
+					"type": "zip",
+					"url": "https://github.com/CHGLongStone/just-core-scripts/archive/master.zip",
+					"reference": "master"
+				}
+			}
+		},
+		{
+			"type": "package",
+			"package": {
+				"name": "just-core/scripts",
+				"version": "master",
+				"source": {
+					"type": "git",
+					"url": "git@github.com:CHGLongStone/just-core-scripts.git",
+					"reference": "master"
+				}
+			}
+		}
+	],
+
+
+composer repository dist/source (downloader) types 
 Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, file, path.
         runs every update
 	"scripts": {
