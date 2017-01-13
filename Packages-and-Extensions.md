@@ -80,7 +80,7 @@ $LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;
 Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, file, path.
 
 #### Running scripts
-these require that the user executing the script and the php user (if defined) have read/execute permissions 
+Multiple options for executing other services via scripts, like running [bower](https://bower.io/) for for front end dependencies. These require that the user executing the script and the php user (if defined) have read/execute permissions 
 [more:](https://getcomposer.org/doc/articles/scripts.md)
 
 ```
