@@ -41,11 +41,12 @@ The namespace call will be something like
 $LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;
 ```
 
-#### Things to know about Composer
-```
-Using external repositories (including private ones) 
-https://getcomposer.org/doc/05-repositories.md#package-2
+## Quick Ref: 
+### Things to know about Composer
 
+#### Using external repositories [including private ones](https://getcomposer.org/doc/05-repositories.md#package-2)
+
+```
 	"repositories": [
 		{
 			"type": "package",
@@ -72,11 +73,18 @@ https://getcomposer.org/doc/05-repositories.md#package-2
 			}
 		}
 	],
+```
 
+#### composer repository dist/source (downloader) types 
 
-composer repository dist/source (downloader) types 
 Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, file, path.
-        runs every update
+
+#### Running scripts
+these require that the user executing the script and the php user (if defined) have read/execute permissions 
+[more:](https://getcomposer.org/doc/articles/scripts.md)
+
+```
+        runs every installation
 	"scripts": {
 		"post-package-install": [
 			"./check_scripts_install.sh;"
@@ -84,4 +92,16 @@ Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, 
 	},
 
 
+```
+
+#### Autoload Directories
+
+```
+	"autoload" : {
+		"classmap" : [
+			"SERVICES",
+			"3RD/PARTY/SERVICES",
+			"OTHER/STUFF",
+		]
+	}
 ```
