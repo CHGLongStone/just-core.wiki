@@ -40,3 +40,9 @@ The namespace call will be something like
 ```
 $LOGIN_SERVICE = new JCORE\SERVICE\AUTH\LOGIN_SERVICE;
 ```
+
+composer info
+```
+composer repository dist (downloader) types 
+Available types: git, svn, fossil, hg, perforce, zip, rar, tar, gzip, xz, phar, file, path.
+```
