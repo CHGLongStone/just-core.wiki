@@ -1,4 +1,4 @@
-just-core
+just-core wiki is deprecated see the main project site [here](https://chglongstone.github.io/just-core/)
 ================================================================================
 
 #just-core 
